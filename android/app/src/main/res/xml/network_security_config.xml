@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Allow cleartext HTTP for development and all domains -->
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+            <certificates src="user" />
+        </trust-anchors>
+    </base-config>
+
+    <!-- Explicitly permit cleartext HTTP for AWS EC2 domain, IP, and local servers -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">amazonaws.com</domain>
+        <domain includeSubdomains="true">compute.amazonaws.com</domain>
+        <domain includeSubdomains="true">ec2-3-25-116-172.ap-southeast-2.compute.amazonaws.com</domain>
+        <domain includeSubdomains="true">3.25.116.172</domain>
+        <domain includeSubdomains="true">vidhilikhit.net</domain>
+        <domain includeSubdomains="true">localhost</domain>
+        <domain includeSubdomains="true">10.0.2.2</domain>
+        <domain includeSubdomains="true">192.168.1.153</domain>
+    </domain-config>
+</network-security-config>
+
