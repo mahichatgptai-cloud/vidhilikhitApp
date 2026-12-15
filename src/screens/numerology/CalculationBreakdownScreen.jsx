@@ -26,6 +26,7 @@ import {
   IconSearch,
   IconInfo,
 } from '../../components/common/VedicIcons';
+import VedicBottomNavBar from '../../components/common/VedicBottomNavBar';
 
 const textValue = (value) => {
   if (value === null || value === undefined) return '';
@@ -90,7 +91,7 @@ export const CalculationBreakdownScreen = ({ navigation }) => {
             styles.safeAreaContainer,
             {
               paddingTop: Math.max(insets.top, vh(1.8)),
-              paddingBottom: Math.max(insets.bottom, vh(2.2)),
+              paddingBottom: vh(7.5) + Math.max(insets.bottom, vh(1.2)),
             },
           ]}
         >
@@ -235,6 +236,8 @@ export const CalculationBreakdownScreen = ({ navigation }) => {
             )}
           </ScrollView>
         </View>
+
+        <VedicBottomNavBar navigation={navigation} activeTab="Numerology" />
       </ImageBackground>
     </View>
   );

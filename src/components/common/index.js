@@ -8,4 +8,5 @@ export { OrnamentalDivider } from './OrnamentalDivider';
 export { VedicDatePickerModal } from './VedicDatePickerModal';
 export { VedicTimePickerModal } from './VedicTimePickerModal';
 export { VedicLocationPickerModal } from './VedicLocationPickerModal';
+export { VedicBottomNavBar } from './VedicBottomNavBar';
 export * from './VedicIcons';

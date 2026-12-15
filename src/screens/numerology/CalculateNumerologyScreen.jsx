@@ -41,6 +41,7 @@ import {
   IconBell,
   IconCalendar,
 } from '../../components/common/VedicIcons';
+import VedicBottomNavBar from '../../components/common/VedicBottomNavBar';
 
 export const CalculateNumerologyScreen = ({ navigation }) => {
   const { t } = useTranslation();
@@ -118,7 +119,7 @@ export const CalculateNumerologyScreen = ({ navigation }) => {
             styles.safeAreaContainer,
             {
               paddingTop: Math.max(insets.top, vh(1.8)),
-              paddingBottom: Math.max(insets.bottom, vh(2.2)),
+              paddingBottom: vh(7.5) + Math.max(insets.bottom, vh(1.2)),
             },
           ]}
         >
@@ -260,6 +261,8 @@ export const CalculateNumerologyScreen = ({ navigation }) => {
             onSelect={(displayDate) => setDob(displayDate)}
           />
         </View>
+
+        <VedicBottomNavBar navigation={navigation} activeTab="Numerology" />
       </ImageBackground>
     </View>
   );

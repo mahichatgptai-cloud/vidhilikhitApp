@@ -22,10 +22,12 @@ DerivedData
 *.xcuserstate
 **/.xcode.env.local
 *.bsp
-
 *.zip
 *.pdf
-app/src/screens/bot/Data/de440.bsp
+*.apk
+node_modules/
+android/app/build/
+ios/build/
 # Android/IntelliJ
 #
 build/

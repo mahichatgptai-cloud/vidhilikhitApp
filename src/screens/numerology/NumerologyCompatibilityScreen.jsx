@@ -40,6 +40,7 @@ import {
   IconSearch,
   IconCalendar,
 } from '../../components/common/VedicIcons';
+import VedicBottomNavBar from '../../components/common/VedicBottomNavBar';
 
 export const NumerologyCompatibilityScreen = ({ navigation }) => {
   const { t } = useTranslation();
@@ -142,7 +143,7 @@ export const NumerologyCompatibilityScreen = ({ navigation }) => {
             styles.safeAreaContainer,
             {
               paddingTop: Math.max(insets.top, vh(1.8)),
-              paddingBottom: Math.max(insets.bottom, vh(2.2)),
+              paddingBottom: vh(7.5) + Math.max(insets.bottom, vh(1.2)),
             },
           ]}
         >
@@ -327,6 +328,8 @@ export const NumerologyCompatibilityScreen = ({ navigation }) => {
             }}
           />
         </View>
+
+        <VedicBottomNavBar navigation={navigation} activeTab="Numerology" />
       </ImageBackground>
     </View>
   );

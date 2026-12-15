@@ -44,6 +44,7 @@ import {
   IconSunSurya,
   IconHeart,
 } from '../../components/common/VedicIcons';
+import VedicBottomNavBar from '../../components/common/VedicBottomNavBar';
 
 export const NumerologyIntroScreen = ({ navigation }) => {
   const { t } = useTranslation();
@@ -82,7 +83,7 @@ export const NumerologyIntroScreen = ({ navigation }) => {
             styles.safeAreaContainer,
             {
               paddingTop: Math.max(insets.top, vh(1.8)),
-              paddingBottom: Math.max(insets.bottom, vh(2.2)),
+              paddingBottom: vh(7.5) + Math.max(insets.bottom, vh(1.2)),
             },
           ]}
         >
@@ -194,6 +195,8 @@ export const NumerologyIntroScreen = ({ navigation }) => {
             </TouchableOpacity>
           </View>
         </View>
+
+        <VedicBottomNavBar navigation={navigation} activeTab="Numerology" />
       </ImageBackground>
     </View>
   );
@@ -316,6 +319,7 @@ const styles = StyleSheet.create({
   bottomButtonContainer: {
     width: '100%',
     paddingTop: vh(1.2),
+    paddingBottom: vh(0.8),
   },
   getStartedButton: {
     width: '100%',

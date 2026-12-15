@@ -37,6 +37,7 @@ import {
   IconFilePdf,
 } from '../../components/common/VedicIcons';
 import numerologyReportPdfService from '../../services/numerologyReportPdfService';
+import VedicBottomNavBar from '../../components/common/VedicBottomNavBar';
 
 const readNumber = (value, keys) => {
   if (value === null || value === undefined) return '—';
@@ -127,7 +128,7 @@ export const NumerologyProfileScreen = ({ navigation }) => {
             styles.safeAreaContainer,
             {
               paddingTop: Math.max(insets.top, vh(1.8)),
-              paddingBottom: Math.max(insets.bottom, vh(2.2)),
+              paddingBottom: vh(7.5) + Math.max(insets.bottom, vh(1.2)),
             },
           ]}
         >
@@ -400,6 +401,8 @@ export const NumerologyProfileScreen = ({ navigation }) => {
             </View>
           </ScrollView>
         </View>
+
+        <VedicBottomNavBar navigation={navigation} activeTab="Numerology" />
       </ImageBackground>
     </View>
   );

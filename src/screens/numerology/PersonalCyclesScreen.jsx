@@ -35,6 +35,7 @@ import {
   IconSearch,
   IconChevronDown,
 } from '../../components/common/VedicIcons';
+import VedicBottomNavBar from '../../components/common/VedicBottomNavBar';
 
 const textValue = (value) => {
   if (value === null || value === undefined) return '';
@@ -105,7 +106,7 @@ export const PersonalCyclesScreen = ({ navigation }) => {
             styles.safeAreaContainer,
             {
               paddingTop: Math.max(insets.top, vh(1.8)),
-              paddingBottom: Math.max(insets.bottom, vh(2.2)),
+              paddingBottom: vh(7.5) + Math.max(insets.bottom, vh(1.2)),
             },
           ]}
         >
@@ -249,6 +250,8 @@ export const PersonalCyclesScreen = ({ navigation }) => {
             </View>
           </Modal>
         </View>
+
+        <VedicBottomNavBar navigation={navigation} activeTab="Numerology" />
       </ImageBackground>
     </View>
   );

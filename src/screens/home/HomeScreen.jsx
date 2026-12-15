@@ -54,6 +54,7 @@ export const HomeScreen = ({ navigation, route }) => {
 
   useFocusEffect(
     useCallback(() => {
+      setActiveTab('Home');
       fetchDashboard();
       fetchProfiles();
     }, [fetchDashboard, fetchProfiles])
